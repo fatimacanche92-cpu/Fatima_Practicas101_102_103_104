@@ -14,7 +14,8 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^1.0.0
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: "^0.13.1" # Asegúrate de tener una versión compatible 
 
 flutter:
   uses-material-design: true
@@ -68,3 +69,8 @@ flutter:
     - packages/shrine_images/35-0.jpg
     - packages/shrine_images/36-0.jpg
     - packages/shrine_images/37-0.jpg
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png" # Reemplaza con la ruta a tu imagen
+  min_sdk_android: 21 # Optional, minimum Android SDK version to support.
